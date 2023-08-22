@@ -1,4 +1,4 @@
-About package:
+## About package:
 
 [![npm version](https://img.shields.io/npm/v/@twohandstudio/quickblocksui.svg)](https://www.npmjs.com/package/@twohandstudio/quickblocksui)
 [![npm downloads](https://img.shields.io/npm/dt/@twohandstudio/quickblocksui.svg)](https://www.npmjs.com/package/@twohandstudio/quickblocksui)
