@@ -22,6 +22,6 @@ npm i @twohandstudio/quickblocksui
 
 ## Contents
 
-- [Parallax](#parallax)
-- [Default Slider](#default-slider)
-- [Slider](#slider)
+- [Parallax](https://github.com/TwoHandStudio/QuickBlocksUI/wiki/Parallax)
+- [Default Slider](https://github.com/TwoHandStudio/QuickBlocksUI/wiki/Default-Slider)
+- [Slider](https://github.com/TwoHandStudio/QuickBlocksUI/wiki/Slider)
